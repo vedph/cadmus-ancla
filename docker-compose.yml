@@ -1,0 +1,60 @@
+services:
+  # MongoDB
+  cadmus-ancla-mongo:
+    image: mongo
+    container_name: cadmus-ancla-mongo
+    environment:
+      - MONGO_DATA_DIR=/data/db
+      - MONGO_LOG_DIR=/dev/null
+    command: mongod --logpath=/dev/null
+    ports:
+      - 27017:27017
+    networks:
+      - cadmus-ancla-network
+
+  # PostgreSQL
+  cadmus-ancla-pgsql:
+    image: postgres
+    container_name: cadmus-ancla-pgsql
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=postgres
+    ports:
+      - 5432:5432
+    networks:
+      - cadmus-ancla-network
+
+  # Cadmus ancla API
+  cadmus-ancla-api:
+    image: vedph2020/cadmus-ancla-api:0.0.1
+    container_name: cadmus-ancla-api
+    ports:
+      - 5101:8080
+    depends_on:
+      - cadmus-ancla-mongo
+      - cadmus-ancla-pgsql
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - CONNECTIONSTRINGS__DEFAULT=mongodb://cadmus-ancla-mongo:27017/{0}
+      - CONNECTIONSTRINGS__AUTH=Server=cadmus-ancla-pgsql;port=5432;Database={0};User Id=postgres;Password=postgres;Include Error Detail=True
+      - CONNECTIONSTRINGS__INDEX=Server=cadmus-ancla-pgsql;port=5432;Database={0};User Id=postgres;Password=postgres;Include Error Detail=True
+      - CONNECTIONSTRINGS__MOL=Server=cadmus-ancla-pgsql;port=5432;Database=mol;User Id=postgres;Password=postgres;Include Error Detail=True
+      - CONNECTIONSTRINGS__TAXOSTORE=Server=cadmus-ancla-pgsql;port=5432;Database=taxo-ancla;User Id=postgres;Password=postgres;Include Error Detail=True
+      - CONNECTIONSTRINGS__ICONCLASS=Server=cadmus-ancla-pgsql;port=5432;Database=iconclass;User Id=postgres;Password=postgres;Include Error Detail=True
+      - SERILOG__CONNECTIONSTRING=mongodb://cadmus-ancla-mongo:27017/{0}-log
+      - STOCKUSERS__0__PASSWORD=P4ss-W0rd!
+      - SEED__DELAY=20
+      - MESSAGING__APIROOTURL=http://cadmusapi.azurewebsiancla.net
+      - MESSAGING__APPROOTURL=http://cadmusapi.com/
+      - MESSAGING__SUPPORTEMAIL=support@cadmus.com
+    volumes:
+      # Iconclass data files (git clone https://github.com/iconclass/data):
+      # imported when the iconclass database is missing (Iconclass:DataDirectory)
+      - ./iconclass-data:/data/iconclass:ro
+    networks:
+      - cadmus-ancla-network
+
+networks:
+  cadmus-ancla-network:
+    driver: bridge

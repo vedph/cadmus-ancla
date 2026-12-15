@@ -1,0 +1,3791 @@
+{
+  "facets": [
+    {
+      "id": "inscription",
+      "label": "inscription",
+      "description": "An inscription.",
+      "colorKey": "E8D4A8",
+      "partDefinitions": [
+        {
+          "typeId": "it.vedph.metadata",
+          "name": "metadata",
+          "description": "Generic metadata.",
+          "colorKey": "9DBCD4",
+          "groupKey": "identity",
+          "sortKey": "01"
+        },
+        {
+          "typeId": "it.vedph.pin-links",
+          "name": "links",
+          "description": "Inner/outer links.",
+          "colorKey": "84B5E8",
+          "groupKey": "identity",
+          "sortKey": "02"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "ins-fn",
+          "name": "categories",
+          "description": "Inscription categories.",
+          "colorKey": "B0A0D8",
+          "groupKey": "identity",
+          "sortKey": "03"
+        },
+        {
+          "typeId": "it.vedph.asserted-historical-dates",
+          "name": "date(s)",
+          "description": "Historical dates.",
+          "colorKey": "E8A0B8",
+          "groupKey": "identity",
+          "sortKey": "04"
+        },
+        {
+          "typeId": "it.vedph.geo.asserted-locations",
+          "name": "locations",
+          "description": "Locations.",
+          "colorKey": "7DC49C",
+          "groupKey": "identity",
+          "sortKey": "05"
+        },
+        {
+          "typeId": "it.vedph.epigraphy.support",
+          "name": "support",
+          "description": "Material support.",
+          "colorKey": "C8B494",
+          "groupKey": "support",
+          "sortKey": "06"
+        },
+        {
+          "typeId": "it.vedph.epigraphy.support-frr",
+          "name": "fragments",
+          "description": "Material support fragments.",
+          "colorKey": "D4C49C",
+          "groupKey": "support",
+          "sortKey": "07"
+        },
+        {
+          "typeId": "it.vedph.epigraphy.technique",
+          "name": "technique",
+          "description": "Techniques and tools.",
+          "colorKey": "E8B078",
+          "groupKey": "support",
+          "sortKey": "08"
+        },
+        {
+          "typeId": "it.vedph.physical-states",
+          "name": "states",
+          "description": "Physical preservation states.",
+          "colorKey": "F8B070",
+          "groupKey": "support",
+          "sortKey": "09"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "ins-lng",
+          "name": "languages",
+          "description": "Inscription language(s).",
+          "colorKey": "70B8C0",
+          "groupKey": "content",
+          "sortKey": "10"
+        },
+        {
+          "typeId": "it.vedph.epigraphy.scripts",
+          "name": "scripts",
+          "description": "Description of scripts.",
+          "colorKey": "88B0C8",
+          "groupKey": "content",
+          "sortKey": "11"
+        },
+        {
+          "typeId": "it.vedph.epigraphy.signs",
+          "name": "signs",
+          "description": "Writing signs.",
+          "colorKey": "90C0D4",
+          "groupKey": "content",
+          "sortKey": "12"
+        },
+        {
+          "typeId": "it.vedph.comment",
+          "name": "comment",
+          "description": "Comment.",
+          "colorKey": "A8D4A8",
+          "groupKey": "content",
+          "sortKey": "13"
+        },
+        {
+          "typeId": "it.vedph.token-text",
+          "roleId": "base-text",
+          "name": "text",
+          "description": "Inscription's text.",
+          "colorKey": "68B0A0",
+          "groupKey": "content",
+          "sortKey": "14"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "roleId": "transl",
+          "name": "translation",
+          "description": "Inscription's translation.",
+          "colorKey": "A0ACC8",
+          "groupKey": "content",
+          "sortKey": "15"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.apparatus",
+          "name": "apparatus",
+          "description": "Critical apparatus.",
+          "colorKey": "C4D490",
+          "groupKey": "content",
+          "sortKey": "16"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.comment",
+          "name": "comments",
+          "description": "Comments to text portions.",
+          "colorKey": "90D4C0",
+          "groupKey": "content",
+          "sortKey": "17"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.chronology",
+          "name": "chronology",
+          "description": "Chronological indications in text.",
+          "colorKey": "D09CD8",
+          "groupKey": "content",
+          "sortKey": "18"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.orthography",
+          "name": "orthography",
+          "description": "Standard orthography.",
+          "colorKey": "E0D4A4",
+          "groupKey": "content",
+          "sortKey": "19"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.epigraphy.ligatures",
+          "name": "ligatures",
+          "description": "Ligatures.",
+          "colorKey": "E0C404",
+          "groupKey": "content",
+          "sortKey": "20"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.pin-links",
+          "name": "links",
+          "description": "Links.",
+          "colorKey": "A0C0F8",
+          "groupKey": "content",
+          "sortKey": "21"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "name": "note",
+          "description": "Free text note.",
+          "colorKey": "ECC4A0",
+          "groupKey": "editorial",
+          "sortKey": "22"
+        },
+        {
+          "typeId": "it.vedph.doc-references",
+          "name": "references",
+          "description": "Documental references.",
+          "colorKey": "9CC894",
+          "groupKey": "editorial",
+          "sortKey": "23"
+        }
+      ]
+    },
+    {
+      "id": "literary",
+      "label": "literary source",
+      "description": "Literary source.",
+      "colorKey": "E0D0F8",
+      "partDefinitions": [
+        {
+          "typeId": "it.vedph.metadata",
+          "name": "metadata",
+          "description": "Generic metadata.",
+          "colorKey": "9DBCD4",
+          "groupKey": "identity",
+          "sortKey": "01"
+        },
+        {
+          "typeId": "it.vedph.pin-links",
+          "name": "links",
+          "description": "Inner/outer links.",
+          "colorKey": "84B5E8",
+          "groupKey": "identity",
+          "sortKey": "02"
+        },
+        {
+          "typeId": "it.vedph.token-text",
+          "roleId": "base-text",
+          "name": "text",
+          "description": "Text passage.",
+          "colorKey": "68B0A0",
+          "groupKey": "content",
+          "sortKey": "03"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "roleId": "transl",
+          "name": "translation",
+          "description": "Passage's translation.",
+          "colorKey": "A0ACC8",
+          "groupKey": "content",
+          "sortKey": "04"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.apparatus",
+          "name": "apparatus",
+          "description": "Critical apparatus.",
+          "colorKey": "C4D490",
+          "groupKey": "content",
+          "sortKey": "05"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.comment",
+          "name": "comments",
+          "description": "Comments to text portions.",
+          "colorKey": "90D4C0",
+          "groupKey": "content",
+          "sortKey": "06"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.chronology",
+          "name": "chronology",
+          "description": "Chronological indications in text.",
+          "colorKey": "D09CD8",
+          "groupKey": "content",
+          "sortKey": "07"
+        },
+        {
+          "typeId": "it.vedph.token-text-layer",
+          "roleId": "fr.it.vedph.pin-links",
+          "name": "links",
+          "description": "Links.",
+          "colorKey": "A0C0F8",
+          "groupKey": "content",
+          "sortKey": "08"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "name": "note",
+          "description": "Free text note.",
+          "colorKey": "ECC4A0",
+          "groupKey": "editorial",
+          "sortKey": "09"
+        },
+        {
+          "typeId": "it.vedph.doc-references",
+          "name": "references",
+          "description": "Documental references.",
+          "colorKey": "9CC894",
+          "groupKey": "editorial",
+          "sortKey": "10"
+        }
+      ]
+    },
+    {
+      "id": "artifact",
+      "label": "artifact",
+      "description": "A human material artifact.",
+      "colorKey": "D4A88C",
+      "partDefinitions": [
+        {
+          "typeId": "it.vedph.metadata",
+          "name": "metadata",
+          "description": "Generic metadata.",
+          "colorKey": "9DBCD4",
+          "groupKey": "identity",
+          "sortKey": "01"
+        },
+        {
+          "typeId": "it.vedph.pin-links",
+          "name": "links",
+          "description": "Inner/outer links.",
+          "colorKey": "84B5E8",
+          "groupKey": "identity",
+          "sortKey": "02"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "art-type",
+          "name": "types",
+          "description": "Artifact types.",
+          "colorKey": "B0A0D8",
+          "groupKey": "identity",
+          "sortKey": "03"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "art-mat",
+          "name": "materials",
+          "description": "Artifact materials.",
+          "colorKey": "CCAC88",
+          "groupKey": "identity",
+          "sortKey": "04"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "art-ctx",
+          "name": "contexts",
+          "description": "Artifact contexts.",
+          "colorKey": "DCC898",
+          "groupKey": "identity",
+          "sortKey": "05"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "evidence",
+          "name": "evidence",
+          "description": "Evidence.",
+          "colorKey": "DCE8E8",
+          "groupKey": "identity",
+          "sortKey": "06"
+        },
+        {
+          "typeId": "it.vedph.asserted-historical-dates",
+          "name": "date(s)",
+          "description": "Historical date(s).",
+          "colorKey": "E8A0B8",
+          "groupKey": "identity",
+          "sortKey": "07"
+        },
+        {
+          "typeId": "it.vedph.geo.asserted-locations",
+          "name": "locations",
+          "description": "Locations.",
+          "colorKey": "7DC49C",
+          "groupKey": "identity",
+          "sortKey": "08"
+        },
+        {
+          "typeId": "it.vedph.comment",
+          "name": "comment",
+          "description": "Comment.",
+          "colorKey": "A8D4A8",
+          "groupKey": "content",
+          "sortKey": "09"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "roleId": "ico",
+          "name": "evidence",
+          "description": "Iconographic description.",
+          "colorKey": "A8C488",
+          "groupKey": "content",
+          "sortKey": "10"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "roleId": "evidence",
+          "name": "evidence",
+          "description": "Evidence note.",
+          "colorKey": "A8D488",
+          "groupKey": "content",
+          "sortKey": "11"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "roleId": "certainty",
+          "name": "certainty",
+          "description": "Certainty note.",
+          "colorKey": "A8B4A8",
+          "groupKey": "content",
+          "sortKey": "12"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "name": "note",
+          "description": "Free text note.",
+          "colorKey": "ECC4A0",
+          "groupKey": "editorial",
+          "sortKey": "13"
+        },
+        {
+          "typeId": "it.vedph.doc-references",
+          "name": "references",
+          "description": "Documental references.",
+          "colorKey": "9CC894",
+          "groupKey": "editorial",
+          "sortKey": "14"
+        }
+      ]
+    },
+    {
+      "id": "site",
+      "label": "site",
+      "description": "A civilization site.",
+      "colorKey": "8CC9A3",
+      "partDefinitions": [
+        {
+          "typeId": "it.vedph.metadata",
+          "name": "metadata",
+          "description": "Generic metadata.",
+          "colorKey": "9DBCD4",
+          "groupKey": "identity",
+          "sortKey": "01"
+        },
+        {
+          "typeId": "it.vedph.pin-links",
+          "name": "links",
+          "description": "Inner/outer links.",
+          "colorKey": "84B5E8",
+          "groupKey": "identity",
+          "sortKey": "02"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "site-type",
+          "name": "types",
+          "description": "Site types.",
+          "colorKey": "B0A0D8",
+          "groupKey": "identity",
+          "sortKey": "03"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "site-feats",
+          "name": "features",
+          "description": "Site features.",
+          "colorKey": "B0A0A8",
+          "groupKey": "identity",
+          "sortKey": "04"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "evidence",
+          "name": "evidence",
+          "description": "Evidence.",
+          "colorKey": "DCE8E8",
+          "groupKey": "identity",
+          "sortKey": "05"
+        },
+        {
+          "typeId": "it.vedph.geo.asserted-toponyms",
+          "name": "toponyms",
+          "description": "Site toponym(s).",
+          "isRequired": true,
+          "colorKey": "B4C888",
+          "groupKey": "identity",
+          "sortKey": "06"
+        },
+        {
+          "typeId": "it.vedph.asserted-historical-dates",
+          "name": "date(s)",
+          "description": "Historical date(s).",
+          "colorKey": "E8A0B8",
+          "groupKey": "identity",
+          "sortKey": "07"
+        },
+        {
+          "typeId": "it.vedph.geo.asserted-locations",
+          "name": "locations",
+          "description": "Locations.",
+          "colorKey": "7DC49C",
+          "groupKey": "identity",
+          "sortKey": "08"
+        },
+        {
+          "typeId": "it.vedph.tes.site-resources",
+          "roleId": "site-res",
+          "name": "resources",
+          "description": "Site resources.",
+          "colorKey": "DCD4A0",
+          "groupKey": "content",
+          "sortKey": "09"
+        },
+        {
+          "typeId": "it.vedph.tes.site-resources",
+          "roleId": "site-prod",
+          "name": "productions",
+          "description": "Site production activities.",
+          "colorKey": "E9E5CD",
+          "groupKey": "content",
+          "sortKey": "10"
+        },
+        {
+          "typeId": "it.vedph.tes.site-resources",
+          "roleId": "site-mark",
+          "name": "markings",
+          "description": "Site markings.",
+          "colorKey": "DCD4A0",
+          "groupKey": "content",
+          "sortKey": "11"
+        },
+        {
+          "typeId": "it.vedph.tes.site-resources",
+          "roleId": "site-store",
+          "name": "storage",
+          "description": "Site storage facilities.",
+          "colorKey": "C4B344",
+          "groupKey": "content",
+          "sortKey": "12"
+        },
+        {
+          "typeId": "it.vedph.comment",
+          "name": "comment",
+          "description": "Comment.",
+          "colorKey": "A8D4A8",
+          "groupKey": "content",
+          "sortKey": "13"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "roleId": "evidence",
+          "name": "evidence",
+          "description": "Evidence note.",
+          "colorKey": "A8D488",
+          "groupKey": "content",
+          "sortKey": "14"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "roleId": "certainty",
+          "name": "certainty",
+          "description": "Certainty note.",
+          "colorKey": "A8B4A8",
+          "groupKey": "content",
+          "sortKey": "15"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "name": "note",
+          "description": "Free text note.",
+          "colorKey": "ECC4A0",
+          "groupKey": "editorial",
+          "sortKey": "16"
+        },
+        {
+          "typeId": "it.vedph.doc-references",
+          "name": "references",
+          "description": "Documental references.",
+          "colorKey": "9CC894",
+          "groupKey": "editorial",
+          "sortKey": "17"
+        }
+      ]
+    },
+    {
+      "id": "cult",
+      "label": "cult",
+      "description": "A religious cult.",
+      "colorKey": "C9A0D4",
+      "partDefinitions": [
+        {
+          "typeId": "it.vedph.metadata",
+          "name": "metadata",
+          "description": "Generic metadata.",
+          "colorKey": "9DBCD4",
+          "groupKey": "identity",
+          "sortKey": "01"
+        },
+        {
+          "typeId": "it.vedph.pin-links",
+          "name": "links",
+          "description": "Inner/outer links.",
+          "colorKey": "84B5E8",
+          "groupKey": "identity",
+          "sortKey": "02"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "cult-type",
+          "name": "types",
+          "description": "Cult types.",
+          "colorKey": "B0A0D8",
+          "groupKey": "identity",
+          "sortKey": "03"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "cult-feats",
+          "name": "features",
+          "description": "Cult features.",
+          "colorKey": "C8A0C0",
+          "groupKey": "identity",
+          "sortKey": "04"
+        },
+        {
+          "typeId": "it.vedph.categories",
+          "roleId": "evidence",
+          "name": "evidence",
+          "description": "Evidence.",
+          "colorKey": "DCE8E8",
+          "groupKey": "identity",
+          "sortKey": "05"
+        },
+        {
+          "typeId": "it.vedph.comment",
+          "name": "comment",
+          "description": "Comment.",
+          "colorKey": "A8D4A8",
+          "groupKey": "content",
+          "sortKey": "06"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "roleId": "evidence",
+          "name": "evidence",
+          "description": "Evidence note.",
+          "colorKey": "A8D488",
+          "groupKey": "content",
+          "sortKey": "07"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "roleId": "certainty",
+          "name": "certainty",
+          "description": "Certainty note.",
+          "colorKey": "A8B4A8",
+          "groupKey": "content",
+          "sortKey": "08"
+        },
+        {
+          "typeId": "it.vedph.note",
+          "name": "note",
+          "description": "Free text note.",
+          "colorKey": "ECC4A0",
+          "groupKey": "editorial",
+          "sortKey": "09"
+        },
+        {
+          "typeId": "it.vedph.doc-references",
+          "name": "references",
+          "description": "Documental references.",
+          "colorKey": "9CC894",
+          "groupKey": "editorial",
+          "sortKey": "10"
+        }
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "id": 1,
+      "label": "complete",
+      "description": "Completed.",
+      "colorKey": "7BC88C"
+    },
+    {
+      "id": 2,
+      "label": "revised",
+      "description": "Revised.",
+      "colorKey": "88B8D8"
+    },
+    {
+      "id": 4,
+      "label": "undisclosed",
+      "description": "Undisclosed access.",
+      "colorKey": "E8A090"
+    }
+  ],
+  "index": {
+    "writer": {
+      "id": "item-index-writer.pgsql"
+    },
+    "reader": {
+      "id": "item-index-reader.pgsql"
+    }
+  },
+  "graph": {
+    "repository": {
+      "id": "graph-repository.ef-pg"
+    }
+  },
+  "thesauri": [
+    {
+      "id": "model-types@en",
+      "entries": [
+        {
+          "id": "it.vedph.asserted-historical-dates",
+          "value": "date(s)"
+        },
+        {
+          "id": "it.vedph.categories",
+          "value": "categories"
+        },
+        {
+          "id": "it.vedph.categories:art-ctx",
+          "value": "artifact contexts"
+        },
+        {
+          "id": "it.vedph.categories:art-mat",
+          "value": "artifact materials"
+        },
+        {
+          "id": "it.vedph.categories:art-type",
+          "value": "artifact types"
+        },
+        {
+          "id": "it.vedph.categories:cult-feats",
+          "value": "cult features"
+        },
+        {
+          "id": "it.vedph.categories:cult-type",
+          "value": "cult types"
+        },
+        {
+          "id": "it.vedph.categories:evidence",
+          "value": "evidence"
+        },
+        {
+          "id": "it.vedph.categories:ico-sub",
+          "value": "icon.subjects"
+        },
+        {
+          "id": "it.vedph.categories:ins-fn",
+          "value": "inscr.functions"
+        },
+        {
+          "id": "it.vedph.categories:ins-lng",
+          "value": "inscr.languages"
+        },
+        {
+          "id": "it.vedph.categories:site-feats",
+          "value": "site features"
+        },
+        {
+          "id": "it.vedph.categories:site-mark",
+          "value": "site resources"
+        },
+        {
+          "id": "it.vedph.categories:site-prod",
+          "value": "site resources"
+        },
+        {
+          "id": "it.vedph.categories:site-res",
+          "value": "site resources"
+        },
+        {
+          "id": "it.vedph.categories:site-store",
+          "value": "site resources"
+        },
+        {
+          "id": "it.vedph.categories:site-type",
+          "value": "site types"
+        },
+        {
+          "id": "it.vedph.comment",
+          "value": "comment"
+        },
+        {
+          "id": "it.vedph.doc-references",
+          "value": "references"
+        },
+        {
+          "id": "it.vedph.epigraphy.scripts",
+          "value": "scripts"
+        },
+        {
+          "id": "it.vedph.epigraphy.signs",
+          "value": "signs"
+        },
+        {
+          "id": "it.vedph.epigraphy.support",
+          "value": "support"
+        },
+        {
+          "id": "it.vedph.epigraphy.support-frr",
+          "value": "fragments"
+        },
+        {
+          "id": "it.vedph.epigraphy.technique",
+          "value": "technique"
+        },
+        {
+          "id": "it.vedph.geo.asserted-locations",
+          "value": "locations"
+        },
+        {
+          "id": "it.vedph.geo.asserted-toponyms",
+          "value": "toponyms"
+        },
+        {
+          "id": "it.vedph.historical-events",
+          "value": "events"
+        },
+        {
+          "id": "it.vedph.index-keywords",
+          "value": "keywords"
+        },
+        {
+          "id": "it.vedph.metadata",
+          "value": "metadata"
+        },
+        {
+          "id": "it.vedph.note",
+          "value": "note"
+        },
+        {
+          "id": "it.vedph.note:transl",
+          "value": "translation"
+        },
+        {
+          "id": "it.vedph.physical-states",
+          "value": "states"
+        },
+        {
+          "id": "it.vedph.pin-links",
+          "value": "links"
+        },
+        {
+          "id": "it.vedph.tes.site-resources:site-res",
+          "value": "resources"
+        },
+        {
+          "id": "it.vedph.tes.site-resources:site-prod",
+          "value": "production"
+        },
+        {
+          "id": "it.vedph.token-text",
+          "value": "text"
+        },
+        {
+          "id": "it.vedph.token-text-layer",
+          "value": "layer"
+        },
+        {
+          "id": "it.vedph.token-text-layer:fr.it.vedph.apparatus",
+          "value": "apparatus layer"
+        },
+        {
+          "id": "it.vedph.token-text-layer:fr.it.vedph.chronology",
+          "value": "chronology layer"
+        },
+        {
+          "id": "it.vedph.token-text-layer:fr.it.vedph.comment",
+          "value": "comment layer"
+        },
+        {
+          "id": "it.vedph.token-text-layer:fr.it.vedph.epigraphy.ligatures",
+          "value": "ligatures layer"
+        },
+        {
+          "id": "it.vedph.token-text-layer:fr.it.vedph.orthography",
+          "value": "orthography layer"
+        },
+        {
+          "id": "it.vedph.token-text-layer:fr.it.vedph.pin-links",
+          "value": "fr.links"
+        },
+        {
+          "id": "fr.it.vedph.apparatus",
+          "value": "fr.apparatus"
+        },
+        {
+          "id": "fr.it.vedph.chronology",
+          "value": "fr.chronology"
+        },
+        {
+          "id": "fr.it.vedph.comment",
+          "value": "fr.comment"
+        },
+        {
+          "id": "fr.it.vedph.epigraphy.ligatures",
+          "value": "ligatures fr."
+        },
+        {
+          "id": "fr.it.vedph.orthography",
+          "value": "fr.orthography"
+        },
+        {
+          "id": "fr.it.vedph.pin-links",
+          "value": "fr.links"
+        }
+      ]
+    },
+    {
+      "id": "categories_art-ctx@en",
+      "entries": [
+        {
+          "id": "funerary",
+          "value": "funerary context"
+        },
+        {
+          "id": "cultic",
+          "value": "cultic context"
+        },
+        {
+          "id": "domestic",
+          "value": "domestic context"
+        },
+        {
+          "id": "public",
+          "value": "public context"
+        },
+        {
+          "id": "settlement",
+          "value": "settlement"
+        },
+        {
+          "id": "production",
+          "value": "production context"
+        },
+        {
+          "id": "storage",
+          "value": "storage context"
+        },
+        {
+          "id": "secondary-deposition",
+          "value": "secondary deposition"
+        },
+        {
+          "id": "surface-find",
+          "value": "surface find"
+        },
+        {
+          "id": "isolated-find",
+          "value": "isolated find"
+        },
+        {
+          "id": "unknown",
+          "value": "unknown context"
+        }
+      ]
+    },
+    {
+      "id": "categories_art-mat@en",
+      "entries": [
+        {
+          "id": "bronze-300011497",
+          "value": "bronze"
+        },
+        {
+          "id": "iron-300011029",
+          "value": "iron"
+        },
+        {
+          "id": "lead-300011020",
+          "value": "lead"
+        },
+        {
+          "id": "marble-300011443",
+          "value": "marble"
+        },
+        {
+          "id": "limestone-300011447",
+          "value": "limestone"
+        },
+        {
+          "id": "sandstone-300011448",
+          "value": "sandstone"
+        },
+        {
+          "id": "basalt-300011445",
+          "value": "basalt"
+        },
+        {
+          "id": "granite-300011452",
+          "value": "granite"
+        },
+        {
+          "id": "porphyry-300011456",
+          "value": "porphyry"
+        },
+        {
+          "id": "tuff-300011458",
+          "value": "tuff"
+        },
+
+        {
+          "id": "terracotta-300010669",
+          "value": "terracotta"
+        },
+        {
+          "id": "glass-300010797",
+          "value": "glass"
+        },
+        {
+          "id": "bone-300011861",
+          "value": "bone"
+        },
+        {
+          "id": "wood-300011914",
+          "value": "wood"
+        },
+        {
+          "id": "plaster-300014078",
+          "value": "plaster"
+        }
+      ]
+    },
+    {
+      "id": "categories_art-type@en",
+      "entries": [
+        {
+          "id": "statues-300047090",
+          "value": "statues"
+        },
+        {
+          "id": "statuettes-300047098",
+          "value": "statuettes"
+        },
+        {
+          "id": "figurines-300189808",
+          "value": "figurines"
+        },
+
+        {
+          "id": "reliefs-300047218",
+          "value": "reliefs (sculpture)"
+        },
+        {
+          "id": "architectural-300003531",
+          "value": "architectural elements"
+        },
+        {
+          "id": "lamps-300038983",
+          "value": "lamps"
+        },
+        {
+          "id": "tools-300024841",
+          "value": "tools"
+        },
+        {
+          "id": "weapons-300036745",
+          "value": "weapons"
+        },
+        {
+          "id": "ornaments-300036708",
+          "value": "ornaments"
+        },
+        {
+          "id": "coins-300037222",
+          "value": "coins"
+        },
+        {
+          "id": "seals-300028692",
+          "value": "seals"
+        },
+        {
+          "id": "vessels-300193015",
+          "value": "vessels"
+        },
+        {
+          "id": "vessels.krater",
+          "value": "vessels: kraters"
+        },
+        {
+          "id": "vessels.krater.-",
+          "value": "vessels: kraters (uns reminding general krater)"
+        },
+        {
+          "id": "vessels.krater.column",
+          "value": "vessels: kraters: column krater"
+        },
+        {
+          "id": "vessels.krater.volute",
+          "value": "vessels: kraters: volute krater"
+        },
+        {
+          "id": "vessels.krater.calyx",
+          "value": "vessels: kraters: calyx krater"
+        },
+        {
+          "id": "vessels.krater.bell",
+          "value": "vessels: kraters: bell krater"
+        },
+        {
+          "id": "vessels.krater.skyphos",
+          "value": "vessels: kraters: skyphos krater"
+        },
+        {
+          "id": "vessels.krater.miniature",
+          "value": "vessels: kraters: miniature krater (krateriskos)"
+        }
+      ]
+    },
+    {
+      "id": "categories_cult-feats@en",
+      "entries": [
+        {
+          "id": "animal-sacrifices",
+          "value": "animal sacrifices"
+        },
+        {
+          "id": "food-consumption",
+          "value": "food consumption"
+        },
+        {
+          "id": "beverage-consumption",
+          "value": "beverage consumption"
+        },
+        {
+          "id": "architectural-models",
+          "value": "architectural models"
+        },
+        {
+          "id": "statuettes",
+          "value": "votive statuettes"
+        },
+        {
+          "id": "lamps",
+          "value": "lamps"
+        },
+        {
+          "id": "weapons",
+          "value": "weapons"
+        },
+        {
+          "id": "epigraphical-evidence",
+          "value": "epigraphical evidence"
+        }
+      ]
+    },
+    {
+      "id": "categories_cult-type@en",
+      "entries": [
+        {
+          "id": "altar-300052391",
+          "value": "altar"
+        },
+        {
+          "id": "bothros",
+          "value": "bothros"
+        },
+        {
+          "id": "oikos",
+          "value": "oikos"
+        },
+        {
+          "id": "temple-peripteral",
+          "value": "peripteral temple"
+        },
+        {
+          "id": "heroon",
+          "value": "heroon"
+        },
+        {
+          "id": "hypogeal-context",
+          "value": "hypogeal context"
+        },
+        {
+          "id": "building-round",
+          "value": "round building"
+        },
+        {
+          "id": "building-religious",
+          "value": "religious building (uncertain type)"
+        },
+        {
+          "id": "deposit-votive",
+          "value": "votive deposit"
+        },
+        {
+          "id": "ritual-activity",
+          "value": "ritual activity area"
+        }
+      ]
+    },
+    {
+      "id": "categories_evidence@en",
+      "entries": [
+        {
+          "id": "stratigraphic-investigation",
+          "value": "stratigraphic investigation"
+        },
+        {
+          "id": "legacy-excavation",
+          "value": "legacy excavation"
+        },
+        {
+          "id": "survey",
+          "value": "archaeological survey"
+        },
+        {
+          "id": "chance-find",
+          "value": "chance find"
+        },
+        {
+          "id": "archaeometric-analysis",
+          "value": "archaeometric analysis"
+        },
+        {
+          "id": "undetermined-context",
+          "value": "unspecified documentary context"
+        }
+      ]
+    },
+    {
+      "id": "categories_ico-sub@en",
+      "entries": [
+        {
+          "id": "horse-46c13141",
+          "value": "horse"
+        },
+        {
+          "id": "zeus-92b1",
+          "value": "Zeus (Jupiter)"
+        },
+        {
+          "id": "hephaestus-92b2",
+          "value": "Hephaestus (Vulcan)"
+        },
+        {
+          "id": "apollo-92b3",
+          "value": "Apollo (Phoebus)"
+        },
+        {
+          "id": "ares-92b4",
+          "value": "Ares (Mars)"
+        },
+        {
+          "id": "hermes-92b5",
+          "value": "Hermes (Mercury)"
+        },
+
+        {
+          "id": "hera-92c1",
+          "value": "Hera (Juno)"
+        },
+        {
+          "id": "athena-92c2",
+          "value": "Athena (Minerva)"
+        },
+        {
+          "id": "artemis-92c3",
+          "value": "Artemis (Diana)"
+        },
+        {
+          "id": "aphrodite-92c4",
+          "value": "Aphrodite (Venus)"
+        },
+        {
+          "id": "hestia-92c5",
+          "value": "Hestia (Vesta)"
+        },
+
+        {
+          "id": "eros-92d1",
+          "value": "Eros (Cupid, Amor)"
+        },
+        {
+          "id": "horae-92d2",
+          "value": "Horae (Seasons)"
+        },
+        {
+          "id": "charites-92d3",
+          "value": "Charites (Graces)"
+        },
+        {
+          "id": "muses-92d4",
+          "value": "Muses"
+        },
+        {
+          "id": "nike-92d5",
+          "value": "Nike"
+        },
+        {
+          "id": "iris-92d6",
+          "value": "Iris"
+        },
+        {
+          "id": "hebe-92d7",
+          "value": "Hebe (Juventas)"
+        },
+        {
+          "id": "ganymede-92d8",
+          "value": "Ganymede"
+        },
+        {
+          "id": "eos-92e1",
+          "value": "Eos (Aurora)"
+        },
+        {
+          "id": "pleiades-92e2",
+          "value": "Pleiades"
+        },
+        {
+          "id": "hyades-92e3",
+          "value": "Hyades"
+        },
+        {
+          "id": "hesperus-92e4",
+          "value": "Hesperus and Phosphorus"
+        },
+        {
+          "id": "winds-92e5",
+          "value": "Winds (gods of the winds)"
+        },
+        {
+          "id": "heaven-92e6",
+          "value": "Lesser deities of Heaven (air/sky phenomena)"
+        },
+        {
+          "id": "poseidon-92h1",
+          "value": "Poseidon (Neptune)"
+        },
+        {
+          "id": "amphitrite-92h2",
+          "value": "Amphitrite"
+        },
+        {
+          "id": "triton-92h3",
+          "value": "Triton"
+        },
+        {
+          "id": "proteus-92h4",
+          "value": "Proteus"
+        },
+        {
+          "id": "glaucus-92h5",
+          "value": "Glaucus"
+        },
+        {
+          "id": "leucothea-92h6",
+          "value": "Leucothea"
+        },
+        {
+          "id": "palaemon-92h7",
+          "value": "Palaemon"
+        },
+        {
+          "id": "dionysius-92l1",
+          "value": "Dionysus (Bacchus, Liber)"
+        },
+        {
+          "id": "cybele-92l2",
+          "value": "Cybele (Rhea Cybele)"
+        },
+        {
+          "id": "nymphs-92l3",
+          "value": "Nymphs"
+        },
+        {
+          "id": "satyrs-92l4",
+          "value": "Satyrs, fauns, Sileni"
+        },
+        {
+          "id": "pan-92l5",
+          "value": "Pan"
+        },
+        {
+          "id": "priapus-92l6",
+          "value": "Priapus"
+        },
+        {
+          "id": "centaurs-92l7",
+          "value": "Centaurs"
+        },
+        {
+          "id": "mountain-92l8",
+          "value": "Mountain gods"
+        },
+        {
+          "id": "demeter-92m1",
+          "value": "Demeter (Ceres)"
+        },
+        {
+          "id": "persephone-92m2",
+          "value": "Persephone (Proserpina, Kore)"
+        },
+        {
+          "id": "fertility-92m3",
+          "value": "Fertility gods (other)"
+        },
+        {
+          "id": "hades-92n1",
+          "value": "Hades (Pluto, Dis Pater, Orcus)"
+        },
+        {
+          "id": "hecate-92n2",
+          "value": "Hecate"
+        },
+        {
+          "id": "erinyes-92n3",
+          "value": "Erinyes (Furies, Eumenides)"
+        },
+        {
+          "id": "keres-92n4",
+          "value": "Keres"
+        },
+        {
+          "id": "hypnos-92n5",
+          "value": "Hypnos and Thanatos"
+        },
+        {
+          "id": "oneiroi-92n6",
+          "value": "Oneiroi (dream gods: Morpheus, Phobetor, Phantasus)"
+        },
+        {
+          "id": "herakles-94l",
+          "value": "Herakles (Hercules)"
+        },
+        {
+          "id": "theseus-94m",
+          "value": "Theseus"
+        },
+        {
+          "id": "meleager-94n",
+          "value": "Meleager"
+        },
+        {
+          "id": "orpheus-94o",
+          "value": "Orpheus"
+        },
+        {
+          "id": "perseus-94p",
+          "value": "Perseus"
+        },
+        {
+          "id": "orion-94q",
+          "value": "Orion"
+        },
+        {
+          "id": "dioscuri-94r",
+          "value": "Dioscuri (Castor and Pollux)"
+        },
+        {
+          "id": "bellerophon-94s",
+          "value": "Bellerophon"
+        },
+        {
+          "id": "oedipus-94t",
+          "value": "Oedipus"
+        },
+        {
+          "id": "heroes-95a",
+          "value": "Greek heroic legends: heroes"
+        },
+        {
+          "id": "heroines-95b",
+          "value": "Greek heroic legends: heroines"
+        },
+
+        {
+          "id": "horseman-46c131",
+          "value": "horseman"
+        },
+        {
+          "id": "kouros-300047570",
+          "value": "kouros"
+        },
+        {
+          "id": "kore-300184818",
+          "value": "kore (statue)"
+        },
+        {
+          "id": "symplegma-300380129",
+          "value": "symplegma (sex act or embrace)"
+        },
+        {
+          "id": "protome-300265033",
+          "value": "protome"
+        }
+      ]
+    },
+    {
+      "id": "categories_ins-fn@en",
+      "entries": [
+        {
+          "id": "function:abecedarium",
+          "value": "abecedarium"
+        },
+        {
+          "id": "function:account",
+          "value": "account"
+        },
+        {
+          "id": "function:advertisement",
+          "value": "advertisement"
+        },
+        {
+          "id": "function:attribution",
+          "value": "attribution"
+        },
+        {
+          "id": "function:attribution:ownership",
+          "value": "ownership"
+        },
+        {
+          "id": "function:attribution:production",
+          "value": "production"
+        },
+        {
+          "id": "function:attribution:production:artist",
+          "value": "artist's signature"
+        },
+        {
+          "id": "function:building",
+          "value": "building"
+        },
+        {
+          "id": "function:cadastral",
+          "value": "cadastral"
+        },
+        {
+          "id": "function:calendar",
+          "value": "calendar"
+        },
+        {
+          "id": "function:certification",
+          "value": "public document"
+        },
+        {
+          "id": "function:civic-allotment",
+          "value": "civic allotment"
+        },
+        {
+          "id": "function:contents",
+          "value": "description of contents"
+        },
+        {
+          "id": "function:decree",
+          "value": "decree"
+        },
+        {
+          "id": "function:dedication",
+          "value": "dedication"
+        },
+        {
+          "id": "function:dedication:votive",
+          "value": "votive"
+        },
+        {
+          "id": "function:defixio",
+          "value": "defixio"
+        },
+        {
+          "id": "function:description",
+          "value": "description of object or contents for commercial or other reasons"
+        },
+        {
+          "id": "function:expressive",
+          "value": "expressive"
+        },
+        {
+          "id": "function:expressive:exhortation",
+          "value": "exhortation"
+        },
+        {
+          "id": "function:expressive:explicit",
+          "value": "explicit"
+        },
+        {
+          "id": "function:expressive:greeting",
+          "value": "greeting"
+        },
+        {
+          "id": "function:funerary",
+          "value": "funerary"
+        },
+        {
+          "id": "function:honorific",
+          "value": "honorific"
+        },
+        {
+          "id": "function:hymn",
+          "value": "hymn"
+        },
+        {
+          "id": "function:inventory",
+          "value": "inventory"
+        },
+        {
+          "id": "function:invocation",
+          "value": "invocation"
+        },
+        {
+          "id": "function:label",
+          "value": "label"
+        },
+        {
+          "id": "function:legal",
+          "value": "legal text"
+        },
+        {
+          "id": "function:legal:contract",
+          "value": "contract"
+        },
+        {
+          "id": "function:legal:testament",
+          "value": "testament"
+        },
+        {
+          "id": "function:letter",
+          "value": "letter"
+        },
+        {
+          "id": "function:lex_sacra",
+          "value": "lex sacra"
+        },
+        {
+          "id": "function:list",
+          "value": "list"
+        },
+        {
+          "id": "function:list:magistrates",
+          "value": "list of magistrates"
+        },
+        {
+          "id": "function:list:priests",
+          "value": "list of priests"
+        },
+        {
+          "id": "function:magical",
+          "value": "magical text"
+        },
+        {
+          "id": "function:mason",
+          "value": "quarry mark"
+        },
+        {
+          "id": "function:measure",
+          "value": "measure"
+        },
+        {
+          "id": "function:measure:weight",
+          "value": "weight"
+        },
+        {
+          "id": "function:milestone",
+          "value": "milestone"
+        },
+        {
+          "id": "function:oracle",
+          "value": "oracle"
+        },
+        {
+          "id": "function:seat",
+          "value": "seat inscription"
+        },
+        {
+          "id": "function:souvenir",
+          "value": "souvenir inscription"
+        },
+        {
+          "id": "function:terminus",
+          "value": "terminus"
+        },
+        {
+          "id": "function:tessera-hospitalis",
+          "value": "tessera hospitalis"
+        },
+        {
+          "id": "function:unassigned",
+          "value": "unassigned"
+        },
+        {
+          "id": "function:unknown",
+          "value": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "categories_ins-lng@en",
+      "entries": [
+        {
+          "id": "grc",
+          "value": "Greek"
+        },
+        {
+          "id": "la",
+          "value": "Latin"
+        }
+      ]
+    },
+    {
+      "id": "categories_site-feats@en",
+      "entries": [
+        {
+          "id": "cults",
+          "value": "cult activity"
+        },
+        {
+          "id": "resources",
+          "value": "resource exploitation"
+        },
+        {
+          "id": "storage",
+          "value": "storage activity"
+        },
+        {
+          "id": "production",
+          "value": "production activity"
+        },
+        {
+          "id": "status-marker",
+          "value": "status markers"
+        },
+        {
+          "id": "representations-figurative",
+          "value": "figurative representations"
+        },
+        {
+          "id": "inscriptions",
+          "value": "epigraphic evidence"
+        }
+      ]
+    },
+    {
+      "id": "categories_site-res@en",
+      "entries": [
+        {
+          "id": "clay-source",
+          "value": "clay source"
+        },
+        {
+          "id": "metal-mine",
+          "value": "metal mine"
+        },
+        {
+          "id": "salt-source",
+          "value": "salt source"
+        },
+        {
+          "id": "stone-quarry",
+          "value": "stone quarry"
+        },
+        {
+          "id": "water-spring",
+          "value": "water spring/hydraulic"
+        }
+      ]
+    },
+    {
+      "id": "categories_site-type@en",
+      "entries": [
+        {
+          "id": "necropolis",
+          "value": "necropolis"
+        },
+        {
+          "id": "isolated-tomb",
+          "value": "isolated tomb"
+        },
+        {
+          "id": "sacred-area",
+          "value": "sacred area"
+        },
+        {
+          "id": "settlement",
+          "value": "settlement"
+        },
+        {
+          "id": "production-area",
+          "value": "production area"
+        },
+        {
+          "id": "extraction-area",
+          "value": "extraction area"
+        },
+        {
+          "id": "movable-artifacts",
+          "value": "area of movable artifacts"
+        },
+        {
+          "id": "uncertain",
+          "value": "uncertain function"
+        },
+        {
+          "id": "multiple",
+          "value": "multiple functions"
+        }
+      ]
+    },
+    {
+      "id": "comment-categories@en",
+      "entries": [
+        {
+          "id": "resources",
+          "value": "resources"
+        },
+        {
+          "id": "production",
+          "value": "production"
+        },
+        {
+          "id": "storage",
+          "value": "storage"
+        },
+        {
+          "id": "trade-exchange",
+          "value": "trade and exchange"
+        },
+        {
+          "id": "craft-production",
+          "value": "craft production"
+        },
+
+        {
+          "id": "communication-routes",
+          "value": "communication routes"
+        },
+        {
+          "id": "transport",
+          "value": "transport"
+        },
+        {
+          "id": "harbour",
+          "value": "harbour"
+        },
+        {
+          "id": "road-route",
+          "value": "road or land route"
+        },
+
+        {
+          "id": "settlement-reference",
+          "value": "settlement reference"
+        },
+        {
+          "id": "settlement-definition",
+          "value": "settlement definition"
+        },
+        {
+          "id": "settlement-foundation",
+          "value": "settlement foundation"
+        },
+        {
+          "id": "settlement-refoundation",
+          "value": "settlement refoundation"
+        },
+
+        {
+          "id": "status-marker",
+          "value": "status marker"
+        },
+        {
+          "id": "institution-office",
+          "value": "institution or office"
+        },
+        {
+          "id": "social-group",
+          "value": "social group"
+        },
+
+        {
+          "id": "epigraphic-reference",
+          "value": "epigraphic reference"
+        },
+        {
+          "id": "epigraphic-practice",
+          "value": "epigraphic practice"
+        },
+
+        {
+          "id": "figurative-representation",
+          "value": "figurative representation"
+        },
+
+        {
+          "id": "toponym",
+          "value": "toponym"
+        },
+        {
+          "id": "region-territory",
+          "value": "region or territory"
+        },
+
+        {
+          "id": "historical-event",
+          "value": "historical event"
+        },
+        {
+          "id": "historical-memory",
+          "value": "historical memory or tradition"
+        },
+
+        {
+          "id": "cult-practice",
+          "value": "cult practice"
+        },
+        {
+          "id": "sanctuary-reference",
+          "value": "sanctuary reference"
+        }
+      ]
+    },
+    {
+      "id": "comment-keyword-languages@en",
+      "targetId": "languages"
+    },
+    {
+      "id": "epi-ligature-types@en",
+      "entries": [
+        {
+          "id": "joint",
+          "value": "joint"
+        },
+        {
+          "id": "inversion",
+          "value": "inversion"
+        },
+        {
+          "id": "overlap",
+          "value": "overlap"
+        },
+        {
+          "id": "replacement",
+          "value": "replacement"
+        },
+        {
+          "id": "graft",
+          "value": "graft"
+        },
+        {
+          "id": "inclusion",
+          "value": "inclusion"
+        },
+        {
+          "id": "connection",
+          "value": "connection"
+        }
+      ]
+    },
+    {
+      "id": "epi-script-casings@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "-"
+        },
+        {
+          "id": "upper",
+          "value": "uppercase"
+        },
+        {
+          "id": "lower",
+          "value": "lowercase"
+        },
+        {
+          "id": "lower-upper",
+          "value": "lowercase/uppercase"
+        }
+      ]
+    },
+    {
+      "id": "epi-script-features@en",
+      "entries": [
+        {
+          "id": "abbr",
+          "value": "abbreviations"
+        },
+        {
+          "id": "punct",
+          "value": "punctuation"
+        },
+        {
+          "id": "enclosed",
+          "value": "enclosed letters"
+        },
+        {
+          "id": "ligatures",
+          "value": "ligatures"
+        }
+      ]
+    },
+    {
+      "id": "epi-script-systems@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "---"
+        },
+        {
+          "id": "latn",
+          "value": "Latin"
+        },
+        {
+          "id": "grek",
+          "value": "Greek"
+        }
+      ]
+    },
+    {
+      "id": "epi-scripts@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "---"
+        }
+      ]
+    },
+    {
+      "id": "epi-signs-features@en",
+      "entries": [
+        {
+          "id": "a",
+          "value": "alpha"
+        },
+        {
+          "id": "b",
+          "value": "beta"
+        },
+        {
+          "id": "g",
+          "value": "gamma"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-count-types@en",
+      "entries": [
+        {
+          "id": "rows",
+          "value": "rows"
+        },
+        {
+          "id": "cols",
+          "value": "columns"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-features@en",
+      "entries": [
+        {
+          "id": "in-situ",
+          "value": "in situ"
+        },
+        {
+          "id": "indoor",
+          "value": "indoor"
+        },
+        {
+          "id": "damnatio",
+          "value": "damnatio"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-materials@en",
+      "entries": [
+        {
+          "id": "material:stone",
+          "value": "stone"
+        },
+        {
+          "id": "material:stone:local",
+          "value": "local stone"
+        },
+        {
+          "id": "material:stone:marble",
+          "value": "marble"
+        },
+        {
+          "id": "material:stone:limestone",
+          "value": "limestone"
+        },
+        {
+          "id": "material:stone:limestone_marl",
+          "value": "limestone marl"
+        },
+        {
+          "id": "material:stone:limestone_tufa",
+          "value": "tufa limestone"
+        },
+        {
+          "id": "material:stone:alabaster",
+          "value": "alabaster"
+        },
+        {
+          "id": "material:stone:basalt",
+          "value": "basalt"
+        },
+        {
+          "id": "material:stone:breccia",
+          "value": "breccia"
+        },
+        {
+          "id": "material:stone:conglomerate",
+          "value": "conglomerate"
+        },
+        {
+          "id": "material:stone:granite",
+          "value": "granite"
+        },
+        {
+          "id": "material:stone:porphyry",
+          "value": "porphyry"
+        },
+        {
+          "id": "material:stone:quarzarenite",
+          "value": "quarzarenite"
+        },
+        {
+          "id": "material:stone:sandstone",
+          "value": "sandstone"
+        },
+        {
+          "id": "material:stone:slate",
+          "value": "slate"
+        },
+        {
+          "id": "material:stone:tuff",
+          "value": "tuff"
+        },
+        {
+          "id": "material:stone:volcanic",
+          "value": "volcanic"
+        },
+        {
+          "id": "material:metal",
+          "value": "metal"
+        },
+        {
+          "id": "material:metal:bronze",
+          "value": "bronze"
+        },
+        {
+          "id": "material:metal:brass",
+          "value": "brass"
+        },
+        {
+          "id": "material:metal:lead",
+          "value": "lead"
+        },
+        {
+          "id": "material:metal:copper",
+          "value": "copper"
+        },
+        {
+          "id": "material:metal:gold",
+          "value": "gold"
+        },
+        {
+          "id": "material:metal:silver",
+          "value": "silver"
+        },
+        {
+          "id": "material:clay",
+          "value": "clay"
+        },
+        {
+          "id": "material:clay:fired",
+          "value": "clay, fired"
+        },
+        {
+          "id": "material:clay:unfired",
+          "value": "clay, unfired"
+        },
+        {
+          "id": "material:ivory",
+          "value": "ivory"
+        },
+        {
+          "id": "material:glass",
+          "value": "glass"
+        },
+        {
+          "id": "material:plaster",
+          "value": "plaster"
+        },
+        {
+          "id": "material:mortar",
+          "value": "mortar"
+        },
+        {
+          "id": "material:unknown",
+          "value": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-states@en",
+      "entries": [
+        {
+          "id": "intact",
+          "value": "intact"
+        },
+        {
+          "id": "damaged",
+          "value": "damaged"
+        },
+        {
+          "id": "fr",
+          "value": "fragmentary"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-object-types@en",
+      "entries": [
+        {
+          "id": "object:ostrakon",
+          "value": "ostrakon"
+        },
+        {
+          "id": "object:stele",
+          "value": "stele"
+        },
+        {
+          "id": "object:aedicula",
+          "value": "aedicula"
+        },
+        {
+          "id": "object:arch_element:arch",
+          "value": "arch"
+        },
+        {
+          "id": "object:belt",
+          "value": "belt"
+        },
+        {
+          "id": "object:bust",
+          "value": "bust"
+        },
+        {
+          "id": "object:plaque",
+          "value": "plaque"
+        },
+        {
+          "id": "object:shield",
+          "value": "shield"
+        },
+        {
+          "id": "object:stamp",
+          "value": "stamp"
+        },
+        {
+          "id": "object:vessel",
+          "value": "vessel"
+        },
+        {
+          "id": "object:vessel:alabastron",
+          "value": "alabastron"
+        },
+        {
+          "id": "object:vessel:amphora",
+          "value": "amphora"
+        },
+        {
+          "id": "object:vessel:aryballos",
+          "value": "aryballos"
+        },
+        {
+          "id": "object:vessel:askos",
+          "value": "askos"
+        },
+        {
+          "id": "object:vessel:bowl",
+          "value": "bowl"
+        },
+        {
+          "id": "object:vessel:cup",
+          "value": "cup"
+        },
+        {
+          "id": "object:vessel:dinos",
+          "value": "dinos"
+        },
+        {
+          "id": "object:vessel:exaleiptron",
+          "value": "exaleiptron"
+        },
+        {
+          "id": "object:vessel:hydria",
+          "value": "hydria"
+        },
+        {
+          "id": "object:vessel:incense-burner",
+          "value": "incense burner"
+        },
+        {
+          "id": "object:vessel:kalathos",
+          "value": "kalathos"
+        },
+        {
+          "id": "object:vessel:kantharos",
+          "value": "kantharos"
+        },
+        {
+          "id": "object:vessel:kernos",
+          "value": "kernos"
+        },
+        {
+          "id": "object:vessel:kothon",
+          "value": "kothon"
+        },
+        {
+          "id": "object:vessel:kotyle",
+          "value": "kotyle"
+        },
+        {
+          "id": "object:vessel:krater",
+          "value": "krater"
+        },
+        {
+          "id": "object:vessel:kyathos",
+          "value": "kyathos"
+        },
+        {
+          "id": "object:vessel:kylix",
+          "value": "kylix"
+        },
+        {
+          "id": "object:vessel:lakaina",
+          "value": "lakaina"
+        },
+        {
+          "id": "object:vessel:lebes",
+          "value": "lebes"
+        },
+        {
+          "id": "object:vessel:lekanis",
+          "value": "lekanis"
+        },
+        {
+          "id": "object:vessel:lekythos",
+          "value": "lekythos"
+        },
+        {
+          "id": "object:vessel:louterion",
+          "value": "louterion"
+        },
+        {
+          "id": "object:vessel:loutrophoros",
+          "value": "loutrophoros"
+        },
+        {
+          "id": "object:vessel:mug",
+          "value": "mug"
+        },
+        {
+          "id": "object:vessel:oinochoe",
+          "value": "oinochoe"
+        },
+        {
+          "id": "object:vessel:olpe",
+          "value": "olpe"
+        },
+        {
+          "id": "object:vessel:patera",
+          "value": "patera"
+        },
+        {
+          "id": "object:vessel:pelike",
+          "value": "pelike"
+        },
+        {
+          "id": "object:vessel:phiale",
+          "value": "phiale"
+        },
+        {
+          "id": "object:vessel:pitcher",
+          "value": "pitcher"
+        },
+        {
+          "id": "object:vessel:pithos",
+          "value": "pithos"
+        },
+        {
+          "id": "object:vessel:plate",
+          "value": "plate"
+        },
+        {
+          "id": "object:vessel:pyxis",
+          "value": "pyxis"
+        },
+        {
+          "id": "object:vessel:rhyton",
+          "value": "rhyton"
+        },
+        {
+          "id": "object:vessel:situla",
+          "value": "situla"
+        },
+        {
+          "id": "object:vessel:skyphos",
+          "value": "skyphos"
+        },
+        {
+          "id": "object:vessel:stand",
+          "value": "stand"
+        },
+        {
+          "id": "object:vessel:stamnos",
+          "value": "stamnos"
+        },
+        {
+          "id": "object:vessel:strainer",
+          "value": "strainer"
+        },
+        {
+          "id": "object:vessel:unguentarium",
+          "value": "unguentarium"
+        },
+        {
+          "id": "object:base",
+          "value": "base"
+        },
+        {
+          "id": "object:mosaic",
+          "value": "mosaic"
+        },
+        {
+          "id": "object:altar",
+          "value": "altar"
+        },
+        {
+          "id": "object:greave",
+          "value": "greave"
+        },
+        {
+          "id": "object:antefix",
+          "value": "antefix"
+        },
+        {
+          "id": "object:sarcophagus",
+          "value": "sarcophagus"
+        },
+        {
+          "id": "object:ash_chest",
+          "value": "ash chest"
+        },
+        {
+          "id": "object:seat",
+          "value": "seat"
+        },
+        {
+          "id": "object:candelabrum",
+          "value": "candelabrum"
+        },
+        {
+          "id": "object:oil_lamp",
+          "value": "oil lamp"
+        },
+        {
+          "id": "object:cistern",
+          "value": "cistern"
+        },
+        {
+          "id": "object:arch_element",
+          "value": "architectural element"
+        },
+        {
+          "id": "object:arch_element:architrave",
+          "value": "architrave"
+        },
+        {
+          "id": "object:arch_element:capital",
+          "value": "column capital"
+        },
+        {
+          "id": "object:arch_element:crepidoma",
+          "value": "crepidoma"
+        },
+        {
+          "id": "object:arch_element:exedra",
+          "value": "exedra"
+        },
+        {
+          "id": "object:arch_element:wall",
+          "value": "wall"
+        },
+        {
+          "id": "object:arch_element:relief",
+          "value": "relief"
+        },
+        {
+          "id": "object:arch_element:sima",
+          "value": "sima"
+        },
+        {
+          "id": "object:arch_element:tympanum",
+          "value": "tympanum"
+        },
+        {
+          "id": "object:arch_element:moulding",
+          "value": "moulding"
+        },
+        {
+          "id": "object:arch_element:balustrade",
+          "value": "balustrade"
+        },
+        {
+          "id": "object:arch_element:plinth",
+          "value": "plinth"
+        },
+        {
+          "id": "object:cupa",
+          "value": "cupa"
+        },
+        {
+          "id": "object:column",
+          "value": "column"
+        },
+        {
+          "id": "object:urn",
+          "value": "urn"
+        },
+        {
+          "id": "object:cover",
+          "value": "cover"
+        },
+        {
+          "id": "object:coin",
+          "value": "coin"
+        },
+        {
+          "id": "object:rostrum",
+          "value": "rostrum"
+        },
+        {
+          "id": "object:statue",
+          "value": "statue"
+        },
+        {
+          "id": "object:tile",
+          "value": "tile"
+        },
+        {
+          "id": "object:sling_bullet",
+          "value": "sling bullet"
+        },
+        {
+          "id": "object:pavement",
+          "value": "pavement"
+        },
+        {
+          "id": "object:pipe",
+          "value": "pipe"
+        },
+        {
+          "id": "object:lamina",
+          "value": "lamina"
+        },
+        {
+          "id": "object:block",
+          "value": "block"
+        },
+        {
+          "id": "object:statue_base",
+          "value": "statue base"
+        },
+        {
+          "id": "object:altar_base",
+          "value": "altar base"
+        },
+        {
+          "id": "object:milestone",
+          "value": "milestone"
+        },
+        {
+          "id": "object:rock-face",
+          "value": "rock face"
+        },
+        {
+          "id": "object:pebble",
+          "value": "pebble"
+        },
+        {
+          "id": "object:funerary_monument",
+          "value": "funerary monument"
+        },
+        {
+          "id": "object:funerary_monument:tomb",
+          "value": "tomb"
+        },
+        {
+          "id": "object:funerary_monument:tomb_cover",
+          "value": "tomb cover"
+        },
+        {
+          "id": "object:funerary_monument:altar",
+          "value": "funerary altar"
+        },
+        {
+          "id": "object:funerary_monument:hypogeum",
+          "value": "hypogeum"
+        },
+        {
+          "id": "object:funerary_monument:rock-cut_tomb",
+          "value": "rock-cut tomb"
+        },
+        {
+          "id": "object:table",
+          "value": "table"
+        },
+        {
+          "id": "object:weight",
+          "value": "weight"
+        },
+        {
+          "id": "object:loom_weight",
+          "value": "loom weight"
+        },
+        {
+          "id": "object:handle",
+          "value": "handle"
+        },
+        {
+          "id": "object:tessera",
+          "value": "tessera"
+        },
+        {
+          "id": "object:basin",
+          "value": "basin"
+        },
+        {
+          "id": "object:caduceus",
+          "value": "caduceus"
+        },
+        {
+          "id": "object:unknown",
+          "value": "unknown"
+        },
+        {
+          "id": "object:brick",
+          "value": "brick"
+        },
+        {
+          "id": "signaculum",
+          "value": "signaculum"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-text-area-frame-types@en",
+      "entries": [
+        {
+          "id": "square",
+          "value": "square"
+        },
+        {
+          "id": "rectangle",
+          "value": "rectangle"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-text-area-layouts@en",
+      "entries": [
+        {
+          "id": "full-page",
+          "value": "full page"
+        },
+        {
+          "id": "columns",
+          "value": "columns"
+        },
+        {
+          "id": "sparse",
+          "value": "sparse lines"
+        }
+      ]
+    },
+    {
+      "id": "epi-support-text-area-types@en",
+      "entries": [
+        {
+          "id": "np",
+          "value": "campo"
+        },
+        {
+          "id": "np-open",
+          "value": "campo aperto"
+        },
+        {
+          "id": "np-overflow",
+          "value": "campo di ripiego"
+        },
+        {
+          "id": "np-natural",
+          "value": "campo rupestre"
+        },
+        {
+          "id": "p",
+          "value": "specchio"
+        },
+        {
+          "id": "p-supplement",
+          "value": "specchio di corredo"
+        },
+        {
+          "id": "p-added",
+          "value": "specchio aggiunto"
+        },
+        {
+          "id": "p-natural",
+          "value": "specchio rupestre"
+        }
+      ]
+    },
+    {
+      "id": "epi-technique-groove-types@en",
+      "entries": [
+        {
+          "id": "v-shaped",
+          "value": "V-shaped"
+        },
+        {
+          "id": "u-shaped",
+          "value": "U-shaped"
+        }
+      ]
+    },
+    {
+      "id": "epi-technique-tools@en",
+      "entries": [
+        {
+          "id": "chisel",
+          "value": "chisel"
+        },
+        {
+          "id": "ink",
+          "value": "ink"
+        },
+        {
+          "id": "saw",
+          "value": "saw"
+        }
+      ]
+    },
+    {
+      "id": "epi-technique-types@en",
+      "entries": [
+        {
+          "id": "execution:chiselled",
+          "value": "chiselled"
+        },
+        {
+          "id": "execution:engraved",
+          "value": "engraved"
+        },
+        {
+          "id": "execution:relief",
+          "value": "in relief"
+        },
+        {
+          "id": "execution:hollow",
+          "value": "hollow"
+        },
+        {
+          "id": "execution:moulded",
+          "value": "moulded"
+        },
+        {
+          "id": "execution:painted",
+          "value": "painted"
+        },
+        {
+          "id": "execution:rubrication",
+          "value": "rubrication"
+        },
+        {
+          "id": "execution:rubrication:red",
+          "value": "rubrication, red colour"
+        },
+        {
+          "id": "execution:rubrication:blue",
+          "value": "rubrication, blue colour"
+        },
+        {
+          "id": "execution:rubrication:gold",
+          "value": "rubrication, gold colour"
+        },
+        {
+          "id": "execution:rubrication:black",
+          "value": "rubrication, black colour"
+        },
+        {
+          "id": "execution:scratched",
+          "value": "scratched"
+        },
+        {
+          "id": "execution:inlaid",
+          "value": "inlaid"
+        },
+        {
+          "id": "execution:punched",
+          "value": "punched"
+        },
+        {
+          "id": "execution:mosaic",
+          "value": "mosaic"
+        },
+        {
+          "id": "execution:incised",
+          "value": "stilo"
+        },
+        {
+          "id": "execution:alveolatae",
+          "value": "litterae alveolatae"
+        },
+        {
+          "id": "execution:stamped",
+          "value": "stamped"
+        }
+      ]
+    },
+    {
+      "id": "epi-writing-techniques@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "---"
+        },
+        {
+          "id": "charcoal",
+          "value": "charcoal"
+        },
+        {
+          "id": "candlesmoke",
+          "value": "candlesmoke"
+        },
+        {
+          "id": "graffiti",
+          "value": "graffiti"
+        },
+        {
+          "id": "graphite",
+          "value": "graphite"
+        },
+        {
+          "id": "ink",
+          "value": "ink"
+        },
+        {
+          "id": "punch",
+          "value": "punch"
+        },
+        {
+          "id": "paint",
+          "value": "paint"
+        }
+      ]
+    },
+    {
+      "id": "languages@en",
+      "entries": [
+        {
+          "id": "en",
+          "value": "English"
+        },
+        {
+          "id": "de",
+          "value": "German"
+        },
+        {
+          "id": "fr",
+          "value": "French"
+        },
+        {
+          "id": "it",
+          "value": "Italian"
+        },
+        {
+          "id": "es",
+          "value": "Spanish"
+        },
+        {
+          "id": "el",
+          "value": "Modern Greek"
+        },
+        {
+          "id": "grc",
+          "value": "Greek"
+        },
+        {
+          "id": "la",
+          "value": "Latin"
+        },
+        {
+          "id": "osc",
+          "value": "Oscan"
+        }
+      ]
+    },
+    {
+      "id": "orthography-languages@en",
+      "entries": [
+        {
+          "id": "grc",
+          "value": "Ancient Greek"
+        },
+        {
+          "id": "la",
+          "value": "Latin"
+        }
+      ]
+    },
+    {
+      "id": "orthography-op-tags@en",
+      "entries": [
+        {
+          "id": "v",
+          "value": "vocoids"
+        },
+        {
+          "id": "v.length",
+          "value": "vocoids: length"
+        },
+        {
+          "id": "v.length.shorten",
+          "value": "vocoids: length: shortening"
+        },
+        {
+          "id": "v.length.lengthen",
+          "value": "vocoids: length: lengthening"
+        },
+        {
+          "id": "v.diphth",
+          "value": "vocoids: diphthongization"
+        },
+        {
+          "id": "v.monophth",
+          "value": "vocoids: monophthongization"
+        },
+        {
+          "id": "c",
+          "value": "contoids"
+        },
+        {
+          "id": "c.pls",
+          "value": "contoids: plosives"
+        },
+        {
+          "id": "c.pls.-",
+          "value": "contoids: plosives"
+        },
+        {
+          "id": "c.pls.spir",
+          "value": "contoids: plosives: spirantization"
+        },
+        {
+          "id": "c.liq",
+          "value": "contoids: liquids"
+        },
+        {
+          "id": "c.liq.-",
+          "value": "contoids: liquids"
+        },
+        {
+          "id": "c.liq.mobility",
+          "value": "contoids: liquids: mobility"
+        },
+        {
+          "id": "c.nas",
+          "value": "contoids: nasals"
+        },
+        {
+          "id": "c.frc",
+          "value": "contoids: fricatives"
+        },
+        {
+          "id": "c.apx",
+          "value": "contoids: approximants"
+        },
+        {
+          "id": "c.length",
+          "value": "contoids: length"
+        },
+        {
+          "id": "c.length.shorten",
+          "value": "contoids: length: degemination"
+        },
+        {
+          "id": "c.length.lengthen",
+          "value": "contoids: length: gemination"
+        }
+      ]
+    },
+    {
+      "id": "orthography-tags@en",
+      "entries": [
+        {
+          "id": "archaic",
+          "value": "archaic"
+        },
+        {
+          "id": "vulgar",
+          "value": "vulgar"
+        },
+        {
+          "id": "epichoric",
+          "value": "epichoric"
+        }
+      ]
+    },
+    {
+      "id": "physical-size-units@en",
+      "entries": [
+        {
+          "id": "cm",
+          "value": "cm"
+        },
+        {
+          "id": "mm",
+          "value": "mm"
+        }
+      ]
+    },
+    {
+      "id": "physical-states@en",
+      "entries": [
+        {
+          "id": "q1",
+          "value": "bad"
+        },
+        {
+          "id": "q2",
+          "value": "good"
+        },
+        {
+          "id": "q3",
+          "value": "excellent"
+        }
+      ]
+    },
+    {
+      "id": "physical-state-features@en",
+      "entries": [
+        {
+          "id": "broken",
+          "value": "broken"
+        },
+        {
+          "id": "scratched",
+          "value": "scratched"
+        },
+        {
+          "id": "dirty",
+          "value": "dirty"
+        }
+      ]
+    },
+    {
+      "id": "site-resource-features_site-mark@en",
+      "entries": [
+        {
+          "id": "differentiated-tomb-types",
+          "value": "differentiated tomb types"
+        },
+        {
+          "id": "distinctive-funerary-habit",
+          "value": "distinctive funerary habit"
+        },
+        {
+          "id": "distinctive-funerary-assemblage",
+          "value": "distinctive funerary assemblage"
+        },
+        {
+          "id": "exotic-good",
+          "value": "exotic good"
+        },
+        {
+          "id": "jewelry",
+          "value": "jewelry"
+        },
+        {
+          "id": "metal-objects",
+          "value": "metal objects"
+        }
+      ]
+    },
+    {
+      "id": "site-resource-features_site-prod@en",
+      "entries": [
+        {
+          "id": "kilns",
+          "value": "kilns"
+        },
+        {
+          "id": "furnaces",
+          "value": "furnaces"
+        },
+        {
+          "id": "slag",
+          "value": "slag"
+        },
+        {
+          "id": "wasters",
+          "value": "wasters"
+        },
+        {
+          "id": "tools",
+          "value": "tools"
+        },
+        {
+          "id": "unfinished-objects",
+          "value": "unfinished objects"
+        },
+        {
+          "id": "production-waste",
+          "value": "production waste"
+        },
+        {
+          "id": "marked-objects",
+          "value": "objects with marks"
+        },
+        {
+          "id": "workshop-installations",
+          "value": "workshop installations"
+        },
+        {
+          "id": "material",
+          "value": "material"
+        },
+        {
+          "id": "material.bronze",
+          "value": "material: bronze"
+        },
+        {
+          "id": "material.clay",
+          "value": "material: clay"
+        },
+        {
+          "id": "material.glass",
+          "value": "material: glass"
+        },
+        {
+          "id": "material.gold",
+          "value": "material: gold"
+        },
+        {
+          "id": "material.iron",
+          "value": "material: iron"
+        },
+        {
+          "id": "material.lead",
+          "value": "material: lead"
+        },
+        {
+          "id": "material.organic",
+          "value": "material: organic"
+        },
+        {
+          "id": "material.silver",
+          "value": "material: silver"
+        },
+        {
+          "id": "material.stone",
+          "value": "material: stone"
+        },
+        {
+          "id": "material.textile",
+          "value": "material: textile"
+        }
+      ]
+    },
+    {
+      "id": "site-resource-features_site-res@en",
+      "entries": [
+        {
+          "id": "extraction-install",
+          "value": "extraction installations"
+        },
+        {
+          "id": "extraction-traces",
+          "value": "extraction traces"
+        },
+        {
+          "id": "processing-traces",
+          "value": "processing traces"
+        },
+        {
+          "id": "slag",
+          "value": "slag"
+        },
+        {
+          "id": "tool-marks",
+          "value": "tool marks"
+        },
+        {
+          "id": "unfinished-products",
+          "value": "unfinished products"
+        },
+        {
+          "id": "epigraphic-evidence",
+          "value": "epigraphic evidence"
+        },
+        {
+          "id": "archaeological-asm",
+          "value": "archaeological assemblage"
+        },
+        {
+          "id": "processing-evidence",
+          "value": "evidence of processing"
+        }
+      ]
+    },
+    {
+      "id": "site-resource-features_site-store@en",
+      "entries": [
+        {
+          "id": "architectural",
+          "value": "architectural"
+        },
+        {
+          "id": "movable",
+          "value": "movable"
+        }
+      ]
+    },
+    {
+      "id": "site-resource-types_site-mark@en",
+      "entries": [
+        {
+          "id": "funerary-evidence",
+          "value": "funerary evidence"
+        }
+      ]
+    },
+    {
+      "id": "site-resource-types_site-prod@en",
+      "entries": [
+        {
+          "id": "ceramic-production",
+          "value": "ceramic production"
+        },
+        {
+          "id": "metalworking",
+          "value": "metalworking"
+        },
+        {
+          "id": "textile-production",
+          "value": "textile production"
+        },
+        {
+          "id": "stone-working",
+          "value": "stone working"
+        },
+        {
+          "id": "food-processing",
+          "value": "food processing"
+        },
+        {
+          "id": "salt-production",
+          "value": "salt production"
+        },
+        {
+          "id": "agriculture",
+          "value": "agriculture"
+        },
+        {
+          "id": "glassworking",
+          "value": "glassworking"
+        },
+        {
+          "id": "bone-ivory-working",
+          "value": "bone/ivory working"
+        }
+      ]
+    },
+    {
+      "id": "site-resource-types_site-res@en",
+      "entries": [
+        {
+          "id": "clay",
+          "value": "clay"
+        },
+        {
+          "id": "quarry",
+          "value": "quarry"
+        },
+        {
+          "id": "mine",
+          "value": "mine"
+        },
+        {
+          "id": "salt",
+          "value": "salt source"
+        },
+        {
+          "id": "water",
+          "value": "water source"
+        }
+      ]
+    },
+    {
+      "id": "site-resource-types_site-store@en",
+      "entries": [
+        {
+          "id": "amphora-transport-container",
+          "value": "amphora/transport container"
+        },
+        {
+          "id": "magazine-storeroom",
+          "value": "magazine/storeroom"
+        },
+        {
+          "id": "pithos-dolium",
+          "value": "pithos/dolium"
+        },
+        {
+          "id": "silo-pit",
+          "value": "silo/pit"
+        }
+      ]
+    },
+    {
+      "id": "site-resource-tags_site-res@en",
+      "targetId": "categories_evidence"
+    },
+    {
+      "id": "site-resource-tags_site-prod@en",
+      "targetId": "categories_evidence"
+    },
+    {
+      "id": "site-resource-tags_site-mark@en",
+      "targetId": "categories_evidence"
+    },
+    {
+      "id": "site-resource-tags_site-store@en",
+      "targetId": "categories_evidence"
+    }
+  ],
+  "seed": {
+    "options": {
+      "seed": 1,
+      "users": ["zeus"],
+      "partRoles": [],
+      "fragmentRoles": []
+    },
+    "partSeeders": [
+      {
+        "id": "seed.it.vedph.asserted-historical-dates"
+      },
+      {
+        "id": "seed.it.vedph.categories:art-ctx",
+        "options": {
+          "maxCategoriesPerItem": 1,
+          "categories": ["funerary", "cultic", "domestic"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.categories:art-mat",
+        "options": {
+          "maxCategoriesPerItem": 1,
+          "categories": [
+            "bronze-300011497",
+            "lead-300011020",
+            "marble-300011443"
+          ]
+        }
+      },
+      {
+        "id": "seed.it.vedph.categories:art-type",
+        "options": {
+          "maxCategoriesPerItem": 1,
+          "categories": [
+            "statues-300047090",
+            "lamps-300038983",
+            "seals-300028692"
+          ]
+        }
+      },
+      {
+        "id": "seed.it.vedph.categories:cult-feats",
+        "options": {
+          "maxCategoriesPerItem": 2,
+          "categories": [
+            "animal-sacrifices",
+            "food-consumption",
+            "beverage-consumption",
+            "statuettes"
+          ]
+        }
+      },
+      {
+        "id": "seed.it.vedph.categories:cult-gods",
+        "options": {
+          "maxCategoriesPerItem": 2,
+          "categories": ["zeus-131", "dionysos-111", "kybele-123"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.categories:cult-type",
+        "options": {
+          "maxCategoriesPerItem": 1,
+          "categories": ["altar-300052391", "bothros", "oikos"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.categories:ico-sub",
+        "options": {
+          "maxCategoriesPerItem": 1,
+          "categories": ["horse-46c13141", "zeus-92b1", "hephaestus-92b2"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.categories:ins-fn",
+        "options": {
+          "maxCategoriesPerItem": 1,
+          "categories": ["christian-383", "decree-384", "doc-357"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.categories:ins-lng",
+        "options": {
+          "maxCategoriesPerItem": 1,
+          "categories": ["grc", "la"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.categories:site-feats",
+        "options": {
+          "maxCategoriesPerItem": 1,
+          "categories": ["cults", "resources", "storage"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.categories:site-res",
+        "options": {
+          "maxCategoriesPerItem": 1,
+          "categories": ["clay-source", "metal-mine", "salt-source"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.categories:site-type",
+        "options": {
+          "maxCategoriesPerItem": 1,
+          "categories": ["necropolis", "isolated-tomb", "sacred-area"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.comment",
+        "options": {
+          "languages": ["en", "it"],
+          "categories": ["decree-384", "honorific-69"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.doc-references"
+      },
+      {
+        "id": "seed.it.vedph.epigraphy.signs"
+      },
+      {
+        "id": "seed.it.vedph.epigraphy.support"
+      },
+      {
+        "id": "seed.it.vedph.epigraphy.support-frr"
+      },
+      {
+        "id": "seed.it.vedph.epigraphy.scripts"
+      },
+      {
+        "id": "seed.it.vedph.geo.asserted-locations"
+      },
+      {
+        "id": "seed.it.vedph.geo.asserted-toponyms"
+      },
+      {
+        "id": "seed.it.vedph.index-keywords",
+        "options": {
+          "indexIds": ["persons", "places"],
+          "languages": ["en", "de", "it", "fr", "sp"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.metadata"
+      },
+      {
+        "id": "seed.it.vedph.note"
+      },
+      {
+        "id": "seed.it.vedph.physical-states"
+      },
+      {
+        "id": "seed.it.vedph.tes.site-resources:site-prod",
+        "options": {
+          "resourceTypes": ["ceramic-production", "metalworking"],
+          "resourceFeatures": ["kilns", "furnaces"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.tes.site-resources:site-res",
+        "options": {
+          "resourceTypes": ["quarry", "mine", "salt", "water"],
+          "resourceFeatures": ["extraction-install", "slag"]
+        }
+      },
+      {
+        "id": "seed.it.vedph.token-text"
+      },
+      {
+        "id": "seed.it.vedph.token-text-layer",
+        "options": {
+          "maxFragmentCount": 3
+        }
+      }
+    ],
+    "fragmentSeeders": [
+      {
+        "id": "seed.fr.it.vedph.apparatus"
+      },
+      {
+        "id": "seed.fr.it.vedph.chronology"
+      },
+      {
+        "id": "seed.fr.it.vedph.comment",
+        "options": {
+          "languages": ["en", "it"],
+          "categories": ["decree-384", "honorific-69"]
+        }
+      },
+      {
+        "id": "seed.fr.it.vedph.epigraphy.ligatures"
+      },
+      {
+        "id": "seed.fr.it.vedph.orthography"
+      },
+      {
+        "id": "seed.fr.it.vedph.pin-links"
+      }
+    ]
+  },
+  "settings": {
+    "models": {
+      "parts": {
+        "it.vedph.asserted-historical-dates": {
+          "thesauriIds": [
+            "asserted-historical-date-tags",
+            "doc-reference-types",
+            "doc-reference-tags"
+          ]
+        },
+        "it.vedph.bibliography": {
+          "thesauriIds": [
+            "bibliography-types",
+            "bibliography-tags",
+            "bibliography-author-roles",
+            "bibliography-languages"
+          ]
+        },
+        "it.vedph.categories": {
+          "thesauriIds": ["categories"]
+        },
+        "it.vedph.chronotopes": {
+          "thesauriIds": [
+            "chronotope-tags",
+            "assertion-tags",
+            "doc-reference-types",
+            "doc-reference-tags"
+          ]
+        },
+        "it.vedph.comment": {
+          "thesauriIds": [
+            "comment-tags",
+            "comment-id-scopes",
+            "asserted-id-features",
+            "comment-id-tags",
+            "assertion-tags",
+            "comment-categories",
+            "comment-keyword-languages",
+            "comment-keyword-indexes",
+            "comment-keyword-tags"
+          ]
+        },
+        "it.vedph.decorated-counts": {
+          "thesauriIds": ["decorated-count-ids", "decorated-count-tags"]
+        },
+        "it.vedph.district-location": {
+          "thesauriIds": [
+            "district-name-languages",
+            "district-name-piece-types"
+          ]
+        },
+        "it.vedph.doc-references": {
+          "thesauriIds": ["doc-reference-types", "doc-reference-tags"]
+        },
+        "it.vedph.external-ids": {
+          "thesauriIds": [
+            "external-id-tags",
+            "external-id-scopes",
+            "assertion-tags",
+            "doc-reference-types",
+            "doc-reference-tags"
+          ]
+        },
+        "it.vedph.flags": {
+          "thesauriIds": ["flags"]
+        },
+        "it.vedph.historical-date": {
+          "thesauriIds": ["doc-reference-types", "doc-reference-tags"]
+        },
+        "it.vedph.historical-events": {
+          "thesauriIds": [
+            "event-types",
+            "event-tags",
+            "chronotope-tags",
+            "assertion-tags",
+            "doc-reference-types",
+            "doc-reference-tags",
+            "event-relations",
+            "pin-link-scopes",
+            "pin-link-tags",
+            "assertion-tags"
+          ]
+        },
+        "it.vedph.index-keywords": {
+          "thesauriIds": ["languages", "keyword-indexes", "keyword-tags"]
+        },
+        "it.vedph.keywords": {
+          "thesauriIds": ["languages"]
+        },
+        "it.vedph.metadata": {
+          "thesauriIds": ["metadata-names", "metadata-types"]
+        },
+        "it.vedph.names": {
+          "thesauriIds": [
+            "name-languages",
+            "name-tags",
+            "name-piece-types",
+            "assertion-tags",
+            "doc-reference-types",
+            "doc-reference-tags"
+          ]
+        },
+        "it.vedph.note": {
+          "thesauriIds": ["note-tags"]
+        },
+        "it.vedph.physical-measurements": {
+          "thesauriIds": [
+            "physical-size-set-names",
+            "physical-size-dim-tags",
+            "physical-size-units"
+          ]
+        },
+        "it.vedph.physical-states": {
+          "thesauriIds": [
+            "physical-states",
+            "physical-state-features",
+            "physical-state-reporters"
+          ]
+        },
+        "it.vedph.pin-links": {
+          "thesauriIds": [
+            "pin-link-scopes",
+            "pin-link-tags",
+            "asserted-id-features",
+            "pin-link-assertion-tags",
+            "pin-link-docref-types",
+            "pin-link-docref-tags"
+          ]
+        },
+        "it.vedph.token-text-layer": {
+          "baseText": true
+        },
+        "it.vedph.epigraphy.formula-patterns": {
+          "thesauriIds": [
+            "epi-formula-pattern-languages",
+            "epi-formula-pattern-tags",
+            "epi-formula-token-tags"
+          ]
+        },
+        "it.vedph.epigraphy.scripts": {
+          "thesauriIds": [
+            "epi-script-systems",
+            "epi-scripts",
+            "epi-script-casings",
+            "epi-script-features"
+          ]
+        },
+        "it.vedph.epigraphy.signs": {
+          "thesauriIds": [
+            "epi-signs-features",
+            "epi-signs-measure-names",
+            "physical-size-units",
+            "physical-size-dim-tags"
+          ]
+        },
+        "it.vedph.epigraphy.support-frr": {
+          "thesauriIds": [
+            "physical-size-tags",
+            "physical-size-units",
+            "physical-size-dim-tags"
+          ]
+        },
+        "it.vedph.epigraphy.support": {
+          "thesauriIds": [
+            "epi-support-materials",
+            "epi-support-object-types",
+            "epi-support-features",
+            "physical-size-tags",
+            "physical-size-units",
+            "physical-size-dim-tags",
+            "epi-support-text-area-types",
+            "epi-support-text-area-layouts",
+            "epi-support-text-area-features",
+            "epi-support-text-area-frame-types",
+            "epi-support-count-types",
+            "epi-support-count-tags"
+          ]
+        },
+        "it.vedph.epigraphy.technique": {
+          "thesauriIds": [
+            "epi-technique-groove-types",
+            "epi-technique-types",
+            "epi-technique-tools"
+          ]
+        },
+        "it.vedph.tes.site-resources": {
+          "thesauriIds": [
+            "site-resource-types",
+            "site-resource-tags",
+            "site-resource-features",
+            "asserted-historical-date-tags",
+            "doc-reference-types",
+            "doc-reference-tags",
+            "site-resource-count-ids",
+            "site-resource-count-tags",
+            "geo-location-tags",
+            "assertion-tags"
+          ]
+        }
+      },
+      "fragments": {
+        "fr.it.vedph.chronology": {
+          "thesauriIds": ["chronology-tags"]
+        },
+        "fr.it.vedph.comment": {
+          "thesauriIds": [
+            "comment-tags",
+            "comment-id-scopes",
+            "asserted-id-features",
+            "comment-id-tags",
+            "assertion-tags",
+            "comment-categories",
+            "comment-keyword-languages",
+            "comment-keyword-indexes",
+            "comment-keyword-tags"
+          ]
+        },
+        "fr.it.vedph.pin-links": {
+          "thesauriIds": [
+            "pin-link-scopes",
+            "pin-link-tags",
+            "asserted-id-features",
+            "pin-link-assertion-tags",
+            "pin-link-docref-types",
+            "pin-link-docref-tags"
+          ]
+        },
+        "fr.it.vedph.apparatus": {
+          "thesauriIds": [
+            "apparatus-tags",
+            "apparatus-witnesses",
+            "apparatus-authors",
+            "apparatus-author-tags",
+            "author-works"
+          ]
+        },
+        "fr.it.vedph.orthography": {
+          "thesauriIds": [
+            "orthography-languages",
+            "orthography-tags",
+            "orthography-op-tags"
+          ]
+        },
+        "fr.it.vedph.epigraphy.ligatures": {
+          "thesauriIds": ["epi-ligature-types"]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+@Cadmus.Ancla.Api_HostAddress = http://localhost:5193
+
+GET {{Cadmus.Ancla.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Cadmus.Ancla.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
